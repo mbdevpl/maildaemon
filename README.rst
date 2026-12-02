@@ -232,7 +232,7 @@ Start Greenmail server in docker:
 
 .. code:: bash
 
-    docker run --rm -d --name greenmail -p 3143:3143 -p 3993:3993 -p 310:3110 -p 3995:3995 -p 3025:3025 -p 3465:3465 -e GREENMAIL_OPTS='-Dgreenmail.verbose -Dgreenmail.setup.test.all -Dgreenmail.hostname=0.0.0.0 -Dgreenmail.users=login:password@domain.com -Dgreenmail.users.login=email -Dgreenmail.auth.disabled' -t greenmail/standalone:2.0.0
+    docker compose up -d greenmail
 
 Make sure that services are running:
 
@@ -244,11 +244,11 @@ Run tests:
 
 .. code:: bash
 
-    TEST_COMM=1 python3 -m coverage run --branch --source . -m unittest -v test.test_smtp_connection
-    TEST_COMM=1 python3 -m coverage run --branch --source . -m unittest -v
+    TEST_COMM=1 uv run -m coverage run --branch --source . -m unittest -v test.test_smtp_connection
+    TEST_COMM=1 uv run -m coverage run --branch --source . -m unittest -v
 
 Stop the Greenmail server:
 
 .. code:: bash
 
-    docker container kill greenmail
+    docker compose down greenmail
