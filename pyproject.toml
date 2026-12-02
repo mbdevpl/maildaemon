@@ -5,11 +5,11 @@ dependencies = [
     'boilerplates[cli,logging]~=1.3',
     'colorama~=0.4',
     'encrypted-config~=0.1',
-    'oauthlib[rsa]~=3.2',
+    'oauthlib[rsa]~=4.0',
     'ordered-set~=4.1',
     'python-daemon~=3.0',
     'python-dateutil~=2.8',
-    'requests-oauthlib~=1.3',
+    'requests-oauthlib~=2.0',
     'timing~=0.5',
     'version-query~=1.8'
 ]

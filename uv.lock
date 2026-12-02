@@ -865,11 +865,11 @@ requires-dist = [
     { name = "boilerplates", extras = ["cli", "logging"], specifier = "~=1.3" },
     { name = "colorama", specifier = "~=0.4" },
     { name = "encrypted-config", specifier = "~=0.1" },
-    { name = "oauthlib", extras = ["rsa"], specifier = "~=3.2" },
+    { name = "oauthlib", extras = ["rsa"], specifier = "~=4.0" },
     { name = "ordered-set", specifier = "~=4.1" },
     { name = "python-daemon", specifier = "~=3.0" },
     { name = "python-dateutil", specifier = "~=2.8" },
-    { name = "requests-oauthlib", specifier = "~=1.3" },
+    { name = "requests-oauthlib", specifier = "~=2.0" },
     { name = "timing", specifier = "~=0.5" },
     { name = "version-query", specifier = "~=1.8" },
 ]
@@ -1113,11 +1113,11 @@ wheels = [
 
 [[package]]
 name = "oauthlib"
-version = "3.3.1"
+version = "4.0.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/0b/5f/19930f824ffeb0ad4372da4812c50edbd1434f678c90c2733e1188edfc63/oauthlib-3.3.1.tar.gz", hash = "sha256:0f0f8aa759826a193cf66c12ea1af1637f87b9b4622d46e866952bb022e538c9", size = 185918, upload-time = "2025-06-19T22:48:08.269Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/33/17/2bb072de0b990303c985f26869fd47bb179024a051f47e7f9d208eb92f8e/oauthlib-4.0.1.tar.gz", hash = "sha256:3d73febdb6faa00f277c81fb04be7b7586fb96fc3b7f0b9c772dada69a25ede7", size = 191219, upload-time = "2026-10-31T09:52:58.008Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/be/9c/92789c596b8df838baa98fa71844d84283302f7604ed565dafe5a6b5041a/oauthlib-3.3.1-py3-none-any.whl", hash = "sha256:88119c938d2b8fb88561af5f6ee0eec8cc8d552b7bb1f712743136eb7523b7a1", size = 160065, upload-time = "2025-06-19T22:48:06.508Z" },
+    { url = "https://files.pythonhosted.org/packages/df/ef/3b8adde1b32a6f540758bff734d3442c621734c83708e5f02b0ba2f43b84/oauthlib-4.0.1-py3-none-any.whl", hash = "sha256:498a298876e996301950a5b053d12c31628bb7b895db03666430c69ce182eb61", size = 161934, upload-time = "2026-10-31T09:52:56.206Z" },
 ]
 
 [package.optional-dependencies]
@@ -1318,15 +1318,15 @@ wheels = [
 
 [[package]]
 name = "requests-oauthlib"
-version = "1.3.1"
+version = "2.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "oauthlib" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/95/52/531ef197b426646f26b53815a7d2a67cb7a331ef098bb276db26a68ac49f/requests-oauthlib-1.3.1.tar.gz", hash = "sha256:75beac4a47881eeb94d5ea5d6ad31ef88856affe2332b9aafb52c6452ccf0d7a", size = 52027, upload-time = "2022-01-29T18:52:24.037Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/42/f2/05f29bc3913aea15eb670be136045bf5c5bbf4b99ecb839da9b422bb2c85/requests-oauthlib-2.0.0.tar.gz", hash = "sha256:b3dffaebd884d8cd778494369603a9e7b58d29111bf6b41bdc2dcd87203af4e9", size = 55650, upload-time = "2024-03-22T20:32:29.939Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6f/bb/5deac77a9af870143c684ab46a7934038a53eb4aa975bc0687ed6ca2c610/requests_oauthlib-1.3.1-py2.py3-none-any.whl", hash = "sha256:2577c501a2fb8d05a304c09d090d6e47c306fef15809d102b327cf8364bddab5", size = 23892, upload-time = "2022-01-29T18:52:22.279Z" },
+    { url = "https://files.pythonhosted.org/packages/3b/5d/63d4ae3b9daea098d5d6f5da83984853c1bbacd5dc826764b249fe119d24/requests_oauthlib-2.0.0-py2.py3-none-any.whl", hash = "sha256:7dd8a5c40426b779b0868c404bdef9768deccf22749cde15852df527e6269b36", size = 24179, upload-time = "2024-03-22T20:32:28.055Z" },
 ]
 
 [[package]]
@@ -1435,15 +1435,15 @@ wheels = [
 
 [[package]]
 name = "timing"
-version = "0.6.0"
+version = "0.6.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
     { name = "version-query" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/8a/a5/edcb1374255e73de8ca8b67cf3ebc1c8a3ab9bdcc348b4154fb15e87bb57/timing-0.6.0.tar.gz", hash = "sha256:75f341a3bb7a893bb78988f51220a1a0ca4dfaaaf2b69bb95fe49fa664b6c542", size = 16260, upload-time = "2025-05-05T12:41:43.176Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/29/be/9fda0e5d0ab24c5f1d7d1102f987b9f8705428861af3accc8f3ae49f96ae/timing-0.6.1.tar.gz", hash = "sha256:d1c176b1af61e1471bf4eddef7dda2a71ad9fb02447d8b1de281b001dee8b89b", size = 16381, upload-time = "2026-12-02T12:15:09.162Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f3/0e/6da554a67029ef45abb32485c3ec0d88c69571a127ef835ff7c04ce9adb2/timing-0.6.0-py3-none-any.whl", hash = "sha256:b72eb85274d573badaa13cca30137ea9059c9d6f877ea998db7796518eebf847", size = 14078, upload-time = "2025-05-05T12:41:41.71Z" },
+    { url = "https://files.pythonhosted.org/packages/a9/df/2a4c54f69f2c22fb39bcf5c189d4b8c0ccb41169b93d1bafa05d1be46b9b/timing-0.6.1-py3-none-any.whl", hash = "sha256:8f944ab0a54e9e9558d8b0295d50f1a697edf14e83971e275c0c988f1f1f9f76", size = 14022, upload-time = "2026-12-02T12:15:08.078Z" },
 ]
 
 [[package]]
