@@ -15,7 +15,7 @@ Multi-server mail filtering daemon supporting IMAP, POP and SMTP.
     :target: https://pypi.org/project/maildaemon
     :alt: package version from PyPI
 
-.. image:: https://github.com/mbdevpl/maildaemon/actions/workflows/python.yml/badge.svg?branch=main
+.. image:: https://github.com/mbdevpl/maildaemon/actions/workflows/test.yml/badge.svg?branch=main
     :target: https://github.com/mbdevpl/maildaemon/actions
     :alt: build status from GitHub
 
