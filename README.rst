@@ -40,7 +40,7 @@ Usage examples are shown in `<examples.ipynb>`_
 Installation
 ============
 
-For simplest installation use :bash:`pip`:
+For simplest installation use ``pip``:
 
 .. code:: bash
 
