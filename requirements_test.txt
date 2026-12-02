@@ -1,2 +1,0 @@
--r requirements.txt
-boilerplates[packaging_tests] ~= 1.0

@@ -55,7 +55,7 @@ For simplest installation use :bash:`pip`:
     pip3 install maildaemon
 
 
-Python 3.13 or later is required, and required dependencies defined in `<requirements.txt>`_
+Python 3.13 or later is required, and required dependencies defined in `<pyproject.toml>`_
 will be automatically installed too.
 
 Maildaemon works based on a JSON configuration file. If it doesn't exist,
