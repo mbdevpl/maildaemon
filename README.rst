@@ -1,10 +1,3 @@
-.. role:: bash(code)
-    :language: bash
-
-.. role:: json(code)
-    :language: json
-
-
 ==========
 maildaemon
 ==========
@@ -15,7 +8,7 @@ Multi-server mail filtering daemon supporting IMAP, POP and SMTP.
     :target: https://pypi.org/project/maildaemon
     :alt: package version from PyPI
 
-.. image:: https://github.com/mbdevpl/maildaemon/actions/workflows/python.yml/badge.svg?branch=main
+.. image:: https://github.com/mbdevpl/maildaemon/actions/workflows/test.yml/badge.svg?branch=main
     :target: https://github.com/mbdevpl/maildaemon/actions
     :alt: build status from GitHub
 
@@ -44,7 +37,6 @@ Usage examples are shown in `<examples.ipynb>`_
 .. contents::
     :backlinks: none
 
-
 Installation
 ============
 
@@ -55,12 +47,11 @@ For simplest installation use :bash:`pip`:
     pip3 install maildaemon
 
 
-Python 3.11 or later is required, and required dependencies defined in `<requirements.txt>`_
+Python 3.13 or later is required, and required dependencies defined in `<pyproject.toml>`_
 will be automatically installed too.
 
 Maildaemon works based on a JSON configuration file. If it doesn't exist,
 default one will be generated. An example is provided in `<test/maildaemon_test_config.json>`_.
-
 
 Supported protocols
 ===================
@@ -79,13 +70,11 @@ Currently, the package has a very limited support for:
 
     You can see how the module works in `<examples/pop_examples.ipynb>`_.
 
-
 Supported authentication
 ========================
 
 *   password
 *   oauth
-
 
 Configuration
 =============
@@ -100,7 +89,6 @@ The configuration file has two sections:
     }
 
 A complete example is provided in `<test/examples/maildaemon_test_config.json>`_.
-
 
 Connections
 -----------
@@ -167,7 +155,6 @@ need to be configured instead. Simplified list of parameters to connect to Gmail
       }
     }
 
-
 Filters
 -------
 
@@ -201,7 +188,6 @@ Filter condition
 
 Details to be decided.
 
-
 Filter actions
 ~~~~~~~~~~~~~~
 
@@ -224,7 +210,6 @@ Filter actions
 
 *   More actions to be implemented.
 
-
 Testing locally
 ===============
 
@@ -232,7 +217,7 @@ Start Greenmail server in docker:
 
 .. code:: bash
 
-    docker run --rm -d --name greenmail -p 3143:3143 -p 3993:3993 -p 310:3110 -p 3995:3995 -p 3025:3025 -p 3465:3465 -e GREENMAIL_OPTS='-Dgreenmail.verbose -Dgreenmail.setup.test.all -Dgreenmail.hostname=0.0.0.0 -Dgreenmail.users=login:password@domain.com -Dgreenmail.users.login=email -Dgreenmail.auth.disabled' -t greenmail/standalone:2.0.0
+    docker compose up -d greenmail
 
 Make sure that services are running:
 
@@ -244,11 +229,11 @@ Run tests:
 
 .. code:: bash
 
-    TEST_COMM=1 python3 -m coverage run --branch --source . -m unittest -v test.test_smtp_connection
-    TEST_COMM=1 python3 -m coverage run --branch --source . -m unittest -v
+    TEST_COMM=1 uv run -m coverage run --branch --source . -m unittest -v test.test_smtp_connection
+    TEST_COMM=1 uv run -m coverage run --branch --source . -m unittest -v
 
 Stop the Greenmail server:
 
 .. code:: bash
 
-    docker container kill greenmail
+    docker compose down greenmail

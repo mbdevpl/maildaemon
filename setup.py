@@ -13,15 +13,15 @@ class Package(boilerplates.setup.Package):
         'Development Status :: 1 - Planning',
         'Environment :: Console',
         'Intended Audience :: Developers',
-        'License :: OSI Approved :: Apache Software License',
         'Natural Language :: English',
         'Operating System :: POSIX :: Linux',
-        'Programming Language :: Python :: 3.11',
+        'Programming Language :: Python :: 3.13',
+        'Programming Language :: Python :: 3.14',
+        'Programming Language :: Python :: 3.15',
         'Programming Language :: Python :: 3 :: Only',
         'Topic :: Utilities',
         'Typing :: Typed']
-    keywords = ['e-mail', 'filter', 'daemon', 'imap', 'pop', 'smtp']
-    entry_points = {'console_scripts': ['maildaemon = maildaemon.__main__:main']}
+    install_requires = []
 
 
 if __name__ == '__main__':
