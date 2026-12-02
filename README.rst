@@ -51,7 +51,7 @@ Python 3.13 or later is required, and required dependencies defined in `<pyproje
 will be automatically installed too.
 
 Maildaemon works based on a JSON configuration file. If it doesn't exist,
-default one will be generated. An example is provided in `<test/maildaemon_test_config.json>`_.
+default one will be generated. An example is provided in `<test/examples/maildaemon_test_config.json>`_.
 
 Supported protocols
 ===================
